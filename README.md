@@ -70,4 +70,4 @@ This app is styled as a **digital magazine/editorial piece** — combining long-
 - **Pandas / NumPy** — Data processing
 
 ## 👤 Author
-**[Your Name]** · Data Science Internship – Week 2 Assignment
+**SHAIK.ARSHIYA TABASUM** · AI & ML Internship – Week 2 Assignment
